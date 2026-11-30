@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "status": "compatible",
-  "checked_at": "2026-11-23T10:53:32.949571+00:00",
+  "checked_at": "2026-11-30T11:49:18.524729+00:00",
   "sitemap_index": "https://zenn.dev/sitemaps/_index.xml",
-  "child_count": 19,
+  "child_count": 20,
   "categories": {
     "article": 6,
     "book": 1,
     "other": 4,
     "publication": 1,
-    "user": 7
+    "user": 8
   },
   "sample_children": [
     {
@@ -33,15 +33,15 @@
       "lastmod": null
     },
     {
-      "loc": "https://zenn.dev/sitemaps/user5.xml.gz",
-      "lastmod": null
-    },
-    {
       "loc": "https://zenn.dev/sitemaps/user6.xml.gz",
       "lastmod": null
     },
     {
       "loc": "https://zenn.dev/sitemaps/user7.xml.gz",
+      "lastmod": null
+    },
+    {
+      "loc": "https://zenn.dev/sitemaps/user8.xml.gz",
       "lastmod": null
     },
     {
